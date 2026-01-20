@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- emmet-image tag inside paragraph[ p>img ] -->
+    <!-- [ > ] is used to nest tags  -->
+     <p>
+        <img src="" alt="">
+    </p>
+    <!-- [ article+section ] will give two tags seperately -->
+    <article></article>
+    <section></section>
+
+    <!-- [ p{content} ] this will create paragraph tags with content inside -->
+    <p>This is a paragraph with content</p>    
+    <h3>this is my first heading</h3>
+
+    <!-- [ p#para1 ] will create a paragraph with id para1 -->
+    <p id="para1"></p>
+
+    <!-- [ p.para ] will create a paragraph with class para -->
+    <p class="para"></p>
+    <article class="dog"></article>
+
+    <!-- to create multiple classes use [ .class1.class2 ] -->
+    <section class="cat dog lion"></section>
+
+    <!-- to create a table use [ table>tr*3>td*2 ] -->
+     <table>
+        <tr>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+        </tr>
+     </table>
+
+    <!-- to create a list use [ ul>li*3 ] -->
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    
+    <!-- anchor tags- [ a{click me} ] -->
+     <a href="">click me</a>
+
+    <!-- [ section>p+p+p ] or [ section>p*3 ]-->
+     <section>
+        <p></p>
+        <p></p>
+        <p></p>
+     </section>
+
+
+
+    <!-- div tag- used as a container or for wrapping -->
+    <!-- to create bookmarks in div, here bookmark to the container and wrapper div -->
+     <div>
+        <a href="#bookmark1">
+            container
+        </a><br>
+        <a href="#bookmark2">
+            wrapper
+        </a><br>
+     </div>
+    <!-- div.container or .container will create a div with class name container -->
+
+    <div class="container" id="bookmark1">
+        <section>
+            <ul>
+                <li>test</li>
+                <li>test</li>
+            </ul>
+            <footer></footer>
+        </section>
+    </div><br>
+
+    <div class="wrapper" id="bookmark2">
+        <header>test2</header>
+        <main>test2</main>
+        <footer>test2</footer>
+    </div><br>
+
+    <!-- block elements- are used to create sections of a page, like headers, footers, and sidebars. They take up the full width available and start on a new line.
+    they are always created in the next line and take up space from left to right completely.
+
+    inline elements- are used for smaller sections of a page, like links, buttons, and text formatting. They only take up as much width as necessary and do not start on a new line.
+    they are created in the same line and take up space only as much as required. -->
+
+    <!-- to check the difference between block and inline elements, you can use style. apply color to the element and check how much space it takes. -->
+    <div style="background-color: blue">check block or inline</div>
+    <div style="background-color: blue">check block or inline</div>
+    <!-- since it took up the whole line and went to the next line for next div, its block -->
+
+    <span style="background-color: red">check block or inline</span>
+    <span style="background-color: red">check block or inline</span>
+    <!-- since it took up only the space required and started in the same line for the next span, its inline -->
+
+    <p>Block elements: <span style="background-color: blue">div</span>, <span style="background-color: blue">section</span>, <span style="background-color: blue">article</span>, <span style="background-color: blue">header</span>, <span style="background-color: blue">footer</span></p>
+    <p>Inline elements: <span style="background-color: red">span</span>, <span style="background-color: red">a</span>, <span style="background-color: red">strong</span>, <span style="background-color: red">em</span></p>
+
+    <!-- if i want a bloc element to behave like an inline element, i can use the style attribute and set it to inline. -->
+    <p style="background-color: green; display: inline;">first para</p>
+    <p style="background-color: green;">second para</p>
+
+
+
+    <!-- LIST -->
+    <!-- ul>(li>p>a)*7 -->
+     <ul>
+        <li>
+            <p><a href=""></a></p>
+        </li>
+        <li>
+            <p><a href=""></a></p>
+        </li>
+        <li>
+            <p><a href=""></a></p>
+        </li>
+        <li>
+            <p><a href=""></a></p>
+        </li>
+        <li>
+            <p><a href=""></a></p>
+        </li>
+        <li>
+            <p><a href=""></a></p>
+        </li>
+        <li>
+            <p><a href=""></a></p>
+        </li>
+     </ul>
+
+    <!-- nav>ul>(li>a)*4 -->
+    <!-- check how to place display them one after the other instead of a new line and also remove the bullets -->
+    
+    <nav>
+        <ul>
+            <li><a href="">1</a></li>
+            <li><a href="">2</a></li>
+            <li><a href="">3</a></li>
+            <li><a href="">4</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

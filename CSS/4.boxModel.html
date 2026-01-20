@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* *{
+            padding:0;
+            margin:0;
+        } to remove the default spaces padding and margin*/
+        h1{
+            background-color: aqua;
+            border-style: solid;
+            border-width: 2px;
+            border-color: brown;
+            border: solid 2px blue; /* shorthand for border */
+            /* border-radius: 5px; round the corners */
+            border-top-left-radius: 5px;
+            border-left: solid 5px red;
+            width: 350px; /* width and height will not work if display is inline */
+            height:200px
+        }
+        .firstpara{
+            background-color: lightcoral;
+            border: solid 5px black;
+            width: 350px;
+        }
+        .secondpara{
+            background-color: lightgreen;
+            border: solid 5px black;
+            width: 350px;
+        }
+        .thirdpara{
+            background-color: lightyellow;
+            border: solid 5px black;
+            width: 350px;
+        }
+        span{
+            background-color: lightgreen;
+            border: solid 5px black;
+            width: 350px;      /* width and height will not work if display is inline */
+        }
+        .box{
+            background-color: lightblue;
+            border: solid 5px black;
+            width: 350px;
+            height: 200px;
+            /* padding:200px; - all sides*/
+            padding: 20px 15px 20px 15px; /* top-right-bottom-left space between the content and the border */
+            margin: 20px; /* space outside the border - all 4 sides.*/
+            box-sizing: border-box; /* include padding and border in the width and height. the size of the box will be that of height and width and padding and margin will be adjusted according to that. */
+            /* box-sizing: content-box; - default value, width and height will not include padding and border- padding and border will be added as extra increasing the box size. */
+        }
+    </style>
+</head>
+<body>
+    <span>
+        Hey there
+    </span>
+    <h1>BORDER</h1>
+
+    <p class="firstpara">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Maiores, natus?</p>
+
+    <p class="secondpara">Lorem, ipsum dolor sit amet consectetur adipisicing elit. At minima porro pariatur repudiandae repellendus saepe suscipit in asperiores aut minus?</p>
+
+    <p class="thirdpara">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae nulla veniam, neque dolore exercitationem vero rem cumque dolor tempore sed beatae maiores voluptate similique, accusantium, quisquam sit nemo corrupti mollitia.</p>
+
+    <h1>BOX MODEL</h1>
+
+    <p class="box">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum aliquam ducimus consequatur labore magnam odio consequuntur rem perspiciatis. Earum commodi omnis temporibus unde distinctio excepturi quo maxime, architecto dolorum enim in incidunt ad inventore natus, voluptatum, nostrum non deserunt dolore.</p>
+
+</body>
+</html>
+
+<!-- box model - margin, border, padding, content -->
+<!-- margin - space outside the border -->
+<!-- border - border around the element -->
+<!-- padding - space between the content and the border -->
+<!-- content - actual content of the element -->
+
+<!-- check w3schools for box model diagram -->

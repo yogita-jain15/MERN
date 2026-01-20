@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="types.css">
+    <style>
+        /* internal css */
+        p{
+            background-color: lightblue;
+        }
+        h1{
+            color: green !important;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: darkblue;">WLCOME HERE</h1>
+    <!-- if inline css and internal css clash for the same property, inline will be applied -->
+    <!-- but i mark a property as important, it will override everything.  -->
+    <!-- inline css -->
+    <p style="background-color: yellow;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Eum, eveniet?</p>
+
+    <p style="color: red;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque fugit amet facilis, corporis rerum qui accusamus voluptatum voluptatibus laboriosam. Minima.</p>
+
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Optio repellendus, dolores rerum neque dignissimos beatae adipisci quod? Fuga asperiores cum corrupti incidunt, inventore consequuntur! Nemo?</p>
+
+    <footer>I am footer</footer>
+</body>
+</html>
+
+<!-- Css depends on
+1. Specificity :- means priority of selectors 
+Inline css > id > class > element
+2. !important 
+3. Order in which cssis declared , the last one have higher priority
+4. Inheritance means some css propertues will apply on all the elements insiade the selector like color but some not like border -->
+
+
+<!-- inline css has highest priority during clash.
+external or internal, which will be applied deoends on the order in which they are declared. 
+if internal css is declared after external css, it will override the properties of external css and vice versa. -->

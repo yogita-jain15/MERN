@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>normal table</p>
+    <table border="1">
+        <thead>
+            <th>sId</th>
+            <th>SName</th>
+            <th>gender</th>
+            <th>age</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1234</td>
+                <td>bill</td>
+                <td>male</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>12345</td>
+                <td>rill</td>
+                <td>female</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>123</td>
+                <td>ryle</td>
+                <td>male</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>1236</td>
+                <td>emma</td>
+                <td>female</td>
+                <td>18</td>
+            </tr>
+        </tbody>
+    </table>
+
+<!-- to display one row info in 3 rows with rowspan: -->
+    <p>table with rowspan</p>
+    <table border="1">
+        <thead>
+            <th>sId</th>
+            <th>SName</th>
+            <th>gender</th>
+            <th>age</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1234</td>
+                <td>bill</td>
+                <td>male</td>
+                <td>10</td>
+            </tr>
+            <tr>
+                <td>12345</td>
+                <td>rill</td>
+                <td>female</td>
+                <td rowspan="3">20</td>
+            </tr>
+            <tr>
+                <td>123</td>
+                <td>ryle</td>
+                <td>male</td>
+            </tr>
+            <tr>
+                <td>1236</td>
+                <td>emma</td>
+                <td>female</td>
+            </tr>
+        </tbody>
+    </table>
+
+<!-- to display one column info in 3 columns with colspan: -->
+    <p>table with colspan</p>
+    <table border="1">
+        <thead>
+            <th>sId</th>
+            <th>SName</th>
+            <th>gender</th>
+            <th>age</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1234</td>
+                <td colspan="3">bill</td>
+            </tr>
+            <tr>
+                <td>12345</td>
+                <td>rill</td>
+                <td>female</td>
+                <td>20</td>
+            </tr>
+            <tr>
+                <td>123</td>
+                <td>ryle</td>
+                <td>male</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>1236</td>
+                <td>emma</td>
+                <td>female</td>
+                <td>18</td>
+            </tr>
+        </tbody>
+    </table>    
+
+    <p>table with rowspan and colspan</p>
+    <table border="1">
+        <tr>
+            <td>COLUMN1</td>
+            <td>COLUMN2</td>
+            <td>COLUMN3</td>
+        </tr>
+        <tr>
+            <td rowspan="2">ROW 1 CELL 1</td>
+            <td>ROW 1 CELL 2</td>
+            <td>ROW 1 CELL 3</td>
+        </tr>
+        <tr>
+            <td>ROW 2 CELL 2</td>
+            <td>ROW 2 CELL 3</td>
+        </tr>
+        <tr>
+            <td colspan="3">ROW 3 CELL 1</td>
+        </tr>
+    </table>
+
+    <p>table with footer</p>
+
+    <table border="1">
+        <thead>
+            <th>no.</th>
+            <th>full name</th>
+            <th>position</th>
+            <th>salary</th>
+            <th>type</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>bill</td>
+                <td>microsoft</td>
+                <td>1000</td>
+                <td rowspan="4">founder</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>steve</td>
+                <td>apple</td>
+                <td>2000</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>larry</td>
+                <td>google</td>
+                <td>1800</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>mark</td>
+                <td>facebook</td>
+                <td>1300</td>
+            </tr>
+            <tfoot>
+                <tr>
+                    <td colspan="3">total expenses</td>
+                    <td>4600</td>
+                </tr>
+            </tfoot>
+        </tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        .block-element{
+            display: block; /* default value, takes full width of the parent element */
+            background-color: lightblue;
+            border: solid 2px black;
+            width: 200px; /* custom width */
+            height: 100px; /* custom height */
+            padding: 10px; /* space between content and border */
+            margin: 10px; /* space outside the border */
+            box-sizing: border-box; /* includes padding and border in the width and height */
+/* When padding + border > height/width, and there's no way to fit content, box-sizing: border-box breaks, and the browser lets the box expand to fit.
+Even with overflow: hidden, the browser must honor the physical space that padding requires.
+In simple terms:
+You can't squeeze 200px of padding into a 100px tall box.
+The padding must take that space, so the box grows vertically to accommodate it.
+overflow: hidden only affects content, not padding or border. 
+to check, change padding to 100px above */            
+        }
+
+        .blockToInline{
+            display: inline; /* default value, takes full width of the parent element */
+            background-color: lightblue;
+            border: solid 2px black;
+            width: 200px; /* custom width */
+            height: 100px; /* custom height */
+            padding: 10px; /* space between content and border */
+            margin: 10px; /* space outside the border */
+            box-sizing: border-box; /* includes padding and border in the width and height */            
+        }
+        .inline-element{
+            display: inline; /* default value, takes only as much width as necessary */
+            background-color: lightgreen;
+            border: solid 2px black;
+            padding: 5px; /* space between content and border */
+            margin: 5px; /* space outside the border, only left and right will be applied */
+            /* width and height will not work if display is inline */
+            height: 200px;
+            width: 200px;
+        }
+
+        .inlineToBlock{
+            display: inline; /* default value, takes only as much width as necessary */
+            background-color: lightgreen;
+            border: solid 2px black;
+            padding: 5px; /* space between content and border */
+            margin: 10px; /* space outside the border, only left and right will be applied */
+            /* width and height will not work if display is inline */
+            height: 200px;
+            width: 200px;
+            display: block; /* changing to block will make it take full width of the parent element- will behave like a block element */
+        }
+        .inlineBlock{
+            display: inline-block; /* takes only as much width as necessary, but can have custom width and height set */
+            background-color: lightcoral;
+            border: solid 2px black;
+            padding: 5px; /* space between content and border */
+            margin: 10px; /* space outside the border, only left and right will be applied */
+            height: 200px;
+            width: 200px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="block-element">
+        DIV ELEMENT1- BLOCK ELEMENT
+    </div>
+    <div class="blockToInline">
+        DIV ELEMENT2- BLOCK ELEMENT
+    </div>
+
+    <span class="inline-element">
+        This is a span element - inline element
+    </span>
+
+    <span class="inlineToBlock">
+        This is a span element - inline element declared as block
+    </span>
+
+    <span class="inlineBlock">
+        This is a span element - inline element declared as inline-block
+    </span>
+
+    <span class="inlineBlock">
+        This is a span element - inline element declared as inline-block
+    </span>
+</body>
+</html>
+
+
+<!-- block elements are elements that take up the full width available, with a new line before and after them.
+-new line
+-full width
+-custom width and height can be set
+-custom padding and margin can be set. -->
+<!-- inline elements are elements that only take up as much width as necessary, and do not start on a new line.
+-same line if width available
+-no custom width and height can be set
+-custom padding can be set
+-no custom margin can be set. it will only be applied left and right. not top and bottom.
+-no new line before and after them.
+-takes up width of the content only. -->
+<!-- inline-block elements are elements that take up as much width as necessary, but can have custom width and height set.
+they behave like inline elements but can have custom width and height set. -->

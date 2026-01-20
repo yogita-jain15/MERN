@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color: beige;
+            border: 1px solid black;
+            margin-bottom: 20px;
+        }
+        .box{
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+            margin: 2px;
+            padding: 2px;
+        }
+        #box1{
+            background-color: aqua;
+        }
+        #box2{
+            background-color: blue;
+        }
+        #box3{
+            background-color: orange;
+        }
+        #box4{
+            background-color: brown;
+        }
+
+        .containerA{
+            background-color:beige;
+            border: 1px solid black;
+            display: flex;          /* by default, the flex direction is row. */
+        }
+        .containerB{
+            background-color: beige;
+            border: 1px solid black;
+            display: flex;          /* by default, the flex direction is row. */
+            flex-direction: column; /* changes the main axis to vertical */
+            /*  flex-direction : row-reverse; */
+        }
+
+        .containerC{
+            background-color:beige;
+            border: 1px solid black;
+            display: flex;          /* by default, the flex direction is row. */
+            flex-wrap: wrap; /* allows items to wrap onto the next line if there is not enough space */
+            /* flex-wrap: nowrap; */ /* default, items will not wrap, they will squeeze to fit in the container */
+            /* flex-wrap: wrap-reverse; */ /* items will wrap to the next line in reverse order */
+        }
+        .containerD{
+            background-color:beige;
+            border: 1px solid black;
+            display: flex;          /* by default, the flex direction is row. */
+            height :400px;
+            justify-content: center; /* aligns items along the main axis (horizontal) */
+            /* justify-content: flex-start; */ /* default, items are aligned to the start of the main axis */
+            /* justify-content: flex-end; */ /* aligns items to the end of the main axis */
+            /* justify-content: space-between; */ /* distributes items evenly, first item at start, last item at end, and remaining items spaced evenly */
+            /* justify-content: space-around; */ /* distributes items evenly with equal space around each item */
+            /* justify-content: space-evenly; */ /* distributes items evenly with equal space between them */
+            /* try with flex direction column as well */
+        }
+        .containerE{
+            background-color:beige;
+            border: 1px solid black;
+            display: flex;    
+            height: 1200px;      
+            align-items: center; /* aligns items along the cross axis (vertical) */
+            /* align-items: flex-start; */ /* aligns items to the start of the cross axis */
+            /* align-items: flex-end; */ /* aligns items to the end of the cross axis */
+            /* align-items: baseline; */ /* aligns items along their baseline */    
+            /* align-items: stretch; */ /* stretches items to fill the container's height, default behavior */
+            /* try with flex direction column as well */
+        }
+        .box1{
+            height: 200px;   /* (comment out for stretch)if height is not hardcoded then stretch property works. */
+            width: 200px;
+            border: 2px solid black;
+            margin: 2px;
+            padding: 2px;
+        }
+        .containerF{
+            background-color:beige;
+            border: 1px solid black;
+            display: flex;  
+            height: 1200px;
+            flex-wrap :wrap;
+            justify-content: start;       /* test for end as well */
+            align-items: start;
+            align-content: start; /* aligns the flex lines when there is extra space in the cross axis */
+            /* align-content: center; */ /* centers the flex lines in the cross axis */
+            /* align-content: space-between; */ /* distributes the flex lines evenly in the cross axis */
+            /* align-content: space-around; */ /* distributes the flex lines evenly with equal space around each line */
+            /* align-content: space-evenly; */ /* distributes the flex lines evenly with equal space between them */
+            /* align-content: stretch; */ /* stretches the flex lines to fill the container's height */
+            /* try with flex direction column as well */        
+        }
+    </style>
+</head>
+<body>
+    <h1>Without flex</h1>
+    <div class="container">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+    </div>
+
+    <h1>Flex - default - row</h1>
+    <div class="containerA">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+    </div>
+
+    <h1>Flex direction - column</h1>
+    <div class="containerB">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+    </div>
+
+    <h1>Flex - wrap</h1>
+    <div class="containerC">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+    </div>
+
+    <h1>justify-content</h1>
+    <div class="containerD">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+    </div>
+
+    <h1>Align Items</h1>
+    <div class="containerE">
+        <div class="box1" id="box1"></div>
+        <div class="box1" id="box2"></div>
+        <div class="box1" id="box3"></div>
+        <div class="box1" id="box4"></div>
+    </div>
+
+    <h1>Align-Contents(when wrapped, there is space btw the itmes- to handle that space)</h1>
+    <div class="containerF">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box" id="box3"></div>
+        <div class="box" id="box4"></div>
+    </div>
+</body>
+</html>
+
+<!-- flexbox - 1D layout model
+parent container - flex container and items are flex items.
+horizontal length - main axis
+vertical length - cross axis
+display: flex; - makes the parent a flex container and items flex items.
+flex-direction: row; - default, main axis is horizontal
+flex-direction: column; - main axis is vertical -->
+<!-- flex-wrap - controls how items wrap within the container- as long as there is space is availabe, items will not wrap, they will keep going to the next line.
+if there is no space at all, then they will sqeeze to fit in the container. -->
+<!-- justify-content - aligns items along the main axis -->
+<!-- align-items - aligns items along the cross axis -->
+<!-- if both justify-content and align-items are used, justify-content will align items along the main axis and align-items will align items along the cross axis. so itmes will be in the center of the container both horizontally and vertically. -->
+<!-- align-items: stretch - default behavior, items stretch to fill the container's height. -->

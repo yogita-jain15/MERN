@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- id of input tag and for attribute of label should be same so they can be mapped -->
+    <!-- to send data to the server we either use the action attribute or specify the button type as submit. -->
+     <form action="">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name here"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <input type="submit" value="Submit here">
+        <!-- or -->
+        <button>Submit</button>
+
+     </form>
+
+     <p>new form</p>
+    <form action="">
+        <label for="datepicker">Choose date:</label>
+        <input type="date" id="datepicker" name="datepicker"><br><br>
+
+        <label for="selector1">choose your dish</label>
+        <select name="dishes" id="selector1">
+            <option value="maggie">Maggie</option>
+            <option value="kurkure">kurkure</option>
+            <option value="chips">chips</option>
+            <option value="bhelpuri">bhelpuri</option>
+        </select><br><br>
+
+        <button>submit</button><br><br>
+
+        <textarea name="txtarea1" id="txtarea1" cols="30" rows="10" placeholder="enter your text here..."></textarea>
+
+    </form>
+
+    <p>fieldset form</p>
+    <!-- fieldset is used to group related elements in a form, and legend is used to provide a caption for the fieldset. Creates a box around the grouped elements. -->
+
+    <form>
+        <fieldset>
+            <legend>html form example</legend>
+            <label for="datepicker">Choose date:</label>
+            <input type="date" id="datepicker" name="datepicker"><br><br>
+
+        <label for="selector1">choose your dish</label>
+        <select name="dishes" id="selector1">
+            <option value="maggie">Maggie</option>
+            <option value="kurkure">kurkure</option>
+            <option value="chips">chips</option>
+            <option value="bhelpuri">bhelpuri</option>
+        </select><br><br>
+
+        <button>submit</button><br><br>
+
+        <textarea name="txtarea1" id="txtarea1" cols="30" rows="10" placeholder="enter your text here..."></textarea>
+        </fieldset>
+    </form>
+
+    <h1>input types</h1>
+    <form>
+        <label for="txt1">Text Field</label>
+        <input type="text" name="txt1" id="txt1" placeholder="text input"><br><br>
+
+        <label for="email">enter email</label>
+        <input type="email" name="email" id="email" placeholder="email input"><br><br>
+
+        <label for="password">enter password</label>
+        <input type="password" name="password" id="password" placeholder="password input"><br><br>
+
+        <label for="number">enter number</label>
+        <input type="number" name="number" id="number" placeholder="number input"><br><br>
+
+        <label for="button">button</label>
+        <input type="button" name="button" id="button" value="click me"><br><br>
+
+        <label for="radio">radio button</label>
+        <input type="radio" name="radio" id="radio1" value="male">
+        <label for="radio1">male</label>
+        <input type="radio" name="radio" id="radio2" value="female">
+        <label for="radio2">female</label><br><br>
+
+        <label for="checkbox">checkbox</label>
+        <input type="checkbox" name="checkbox1" id="checkbox1" value="option1">
+        <label for="checkbox1">hindi</label>
+        <input type="checkbox" name="checkbox2" id="checkbox2" value="option2">
+        <label for="checkbox2">english</label><br><br>
+
+        <label for="fileselect">Upload:</label>
+        <input type="file" name="fileselect" id="fileselect"><br><br>
+
+        <label for="image">click image:</label>
+        <input type="image" src="https://via.placeholder.com/150" alt="click here" name="image" id="image" width="20px" height="20px"><br><br>
+
+    </form>
+
+
+    <h1>FORM 1</h1>
+
+    <form action="">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name here"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="phonenumber">Phone number:</label><br>
+        <input type="tel" name="phonenumber" id="phonenumber" placeholder="number input"><br><br>
+
+        <label for="occupation">Occupation:</label><br>
+        <select name="occupation" id="selector1">
+            <option value="student">student</option>
+            <option value="professional">professional</option>
+            <option value="other">other</option>
+        </select><br><br>
+
+        <fieldset>
+            <legend>Topics of interest</legend>
+
+            <input type="checkbox" name="checkbox" id="checkbox1">
+            <label for="checkbox1">HTML</label>
+
+            <input type="checkbox" name="checkbox" id="checkbox2">
+            <label for="checkbox2">CSS</label>
+
+            <input type="checkbox" name="checkbox" id="checkbox3">
+            <label for="checkbox3">JAVASCRIPT</label><br>
+
+        </fieldset><br>
+
+        <label for="comments">Comments:</label><br>
+        <textarea name="comments" id="comments" cols="30" rows="4" placeholder="Enter your comments here..."></textarea>
+
+        <button>register</button>
+    </form>
+</body>
+</html>

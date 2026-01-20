@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            border: 1px solid red;
+            background-color: beige;
+            margin-bottom: 100px;
+        }
+        .child{
+            border: 1px solid green;
+            background-color: aqua;
+            width: 20%; 
+        }    
+        .container{
+            background-color: beige;
+            border: 1px solid red;
+            height: 80vh;
+            width: 50vw;
+            margin-bottom: 100px;
+        }
+        .pixels{
+            border: 1px solid black;
+            font-size: 100px;
+            margin-bottom: 100px;
+        }
+        .box {
+            background-color: lightblue;
+            border: 5px solid darkblue;
+            padding: 10px;
+            margin: 1em 0;
+        }
+
+        .wrapper {     
+            margin-bottom: 100px;  
+            border: 1px solid black;      /*current parent- body - 16px-1em*/
+            font-size: 1em;
+        }
+
+        .px {
+            width: 200px;
+        }
+
+        .vw {
+            width: 10vw;
+        }
+
+        .em {
+            width: 10em;
+        }
+
+        .emExplained{
+            margin-bottom: 100px;
+            border: 1px solid black;
+            font-size: 10px;
+        }
+        .childEm{
+            font-size: 10em;     /* 10em = 100px, as the font size of the parent is 10px */
+        }
+
+        .para{
+            font-size: 5rem;      /* 5rem = 80px, as the root element's (HTML TAG) font size is 16px */
+            border: 1px solid black;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <div class="child">
+            CHILD
+        </div>
+    </div>
+
+    <div class="container">
+        WELCOME HERE!
+    </div>
+
+    <div class="pixels">
+        TEST PIXEL
+    </div>
+
+    <div class="wrapper">
+        <div class="box px">I am 200px wide</div>
+        <div class="box vw">I am 10vw wide</div>
+        <div class="box em">I am 10em wide</div>
+    </div>
+
+    <div class="emExplained">
+        <div class="childEm">
+            welcome
+        </div>
+    </div>
+
+    <p class="para">
+        Check Rem.
+    </p>
+
+</body>
+</html>
+
+<!-- % unit is directly proportional to the parent element's size.
+        If the parent element has a width of 500px, then 20% will be 100px  -->
+
+<!-- vh unit is based on the viewport height.
+        1vh = 1% of the viewport height.
+        If the viewport height is 1000px, then 1vh = 10px.
+        So, 80vh = 800px. 
+vw unit is based on the viewport width.
+        1vw = 1% of the viewport width.
+        If the viewport width is 1000px, then 1vw = 10px.
+        So, 50vw = 500px. -->
+<!-- em unit is based on the font size of the element.
+        1em = font size of the element.
+        If the font size is 16px, then 1em = 16px.
+        So, 2em = 32px.
+        generally default font size is 16px.
+        If the font size is changed, then 1em will change accordingly. -->
+<!-- rem- relative to root element's font size. (like the html tag as root element)
+        1rem = font size of the root element.
+        If the root element's font size is 16px, then 1rem = 16px.
+        So, 2rem = 32px.
+        If the root element's font size is changed, then 1rem will change accordingly. --> 
+<!-- physical and logical pixels are different.
+        1 physical pixel = 1 logical pixel.
+        1 logical pixel = 1/96 inch.
+        So, 1 physical pixel = 1/96 inch.
+        If the screen resolution is 96dpi, then 1 physical pixel = 1 logical pixel.
+        If the screen resolution is 192dpi, then 1 physical pixel = 2 logical pixels.  -->
+<!-- ppi - pixels per inch
+       
+dpi - dots per inch
+        1 inch = 2.54 cm
+        1cm = 37.7952755906 pixels
+        So, 1 inch = 96 pixels (for 96dpi)
+        So, 1cm = 37.7952755906 pixels (for 96dpi)  -->
+<!-- difference between ppi and dpi is that ppi is used for screens and dpi is used for printers.
+        ppi is the number of pixels in an inch on a screen.
+        dpi is the number of dots in an inch on a printer. -->
+
+
+    
